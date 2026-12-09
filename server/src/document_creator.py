@@ -1,7 +1,7 @@
 from typing import List, Dict, Any
 from dataclasses import dataclass, asdict
 from pathlib import Path
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 @dataclass
